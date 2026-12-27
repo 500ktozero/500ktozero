@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "asOf": null,
   "period": null,
   "baselineDebt": null,
@@ -14,5 +14,24 @@
   "sleepHours": null,
   "familyHours": null,
   "personalHours": null,
-  "timeRecovered": null
+  "timeRecovered": null,
+  "loanBalance": null,
+  "financeEstimated": true,
+  "campaigns": {
+    "givesendgo": {
+      "goal": 170000,
+      "raised": 0,
+      "asOf": "2026-12-26",
+      "approved": false
+    },
+    "whydonate": {
+      "goal": 150000,
+      "raised": 0,
+      "asOf": "2026-12-26",
+      "approved": false
+    },
+    "israelgives": null,
+    "giveback": null,
+    "charidy": null
+  }
 }
